@@ -96,6 +96,14 @@ Site estático: arraste a pasta para Netlify, Vercel, Cloudflare Pages ou GitHub
 
 Repositório: **https://github.com/ELPGREEN/studio-peritale-valenza**
 
+## Domínio, compartilhamento e favicons
+
+- **Base URL atual:** preview no GitHub Pages (`https://elpgreen.github.io/studio-peritale-valenza/`).
+- Ao publicar em `www.studioperitalevalenza.com`, troque a base em: `canonical`, `og:url`, `og:image`, `twitter:image`, JSON-LD (`@id`, `url`, `image`, `logo`), `robots.txt` e `sitemap.xml`.
+- **Imagem de compartilhamento:** `assets/img/og.jpg` — 1200×630, JPEG (~53 KB), com monograma, marca e anel.
+- **Favicons:** `favicon.ico` (16/32/48), `favicon.svg`, PNGs 16/32/48/64/180/192/512, `apple-touch-icon.png` e `site.webmanifest`.
+- Após conectar o domínio, revalide o cache social: Facebook Sharing Debugger, LinkedIn Post Inspector e uma nova conversa no WhatsApp.
+
 ## Compatibilidade
 
 Chrome, Edge, Safari e Firefox recentes. Usa `aspect-ratio`, `clamp()`, `svh`, IntersectionObserver e `inert` (com fallback natural). Respeita `prefers-reduced-motion`.

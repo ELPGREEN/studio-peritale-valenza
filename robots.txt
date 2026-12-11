@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.studioperitalevalenza.com/sitemap.xml
+Sitemap: https://elpgreen.github.io/studio-peritale-valenza/sitemap.xml
