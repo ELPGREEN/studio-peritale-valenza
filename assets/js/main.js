@@ -41,6 +41,11 @@
     .map(a => $(a.getAttribute('href')))
     .filter(Boolean);
 
+  // limpa o item ativo quando estamos no topo/hero
+  window.addEventListener('scroll', () => {
+    if (window.scrollY < 180) navLinks.forEach(a => a.classList.remove('active'));
+  }, { passive: true });
+
   if ('IntersectionObserver' in window && sections.length) {
     const navObs = new IntersectionObserver(entries => {
       entries.forEach(entry => {
