@@ -4,6 +4,9 @@ Página única (one-page) de luxo para **Studio Peritale Valenza · Alberto Rasp
 
 Construída do zero como uma versão mais sofisticada e completa da referência: estética editorial em preto, dourado e marfim, tipografia serifada, animações discretas e foco em conversão.
 
+**Preview:** https://elpgreen.github.io/studio-peritale-valenza/  
+**Repositório:** https://github.com/ELPGREEN/studio-peritale-valenza
+
 ---
 
 ## Como visualizar
