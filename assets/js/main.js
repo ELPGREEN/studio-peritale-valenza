@@ -136,6 +136,31 @@
     counters.forEach(c => countObs.observe(c));
   }
 
+  /* ---------- watch vitrine: foto rola dentro da caixa ---------- */
+  const rollImages = $$('.media-roll img');
+  if (rollImages.length && !reduceMotion) {
+    let rollRaf = null;
+    const updateRolls = () => {
+      const vh = window.innerHeight;
+      rollImages.forEach(img => {
+        const frame = img.closest('.watch-media');
+        if (!frame) return;
+        const r = frame.getBoundingClientRect();
+        if (r.bottom < -80 || r.top > vh + 80) return;
+        const progress = Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height)));
+        const shift = (progress - 0.5) * 88; /* ±44px */
+        img.style.transform = 'translate3d(0, ' + shift.toFixed(1) + 'px, 0)';
+      });
+      rollRaf = null;
+    };
+    const scheduleRolls = () => {
+      if (!rollRaf) rollRaf = requestAnimationFrame(updateRolls);
+    };
+    window.addEventListener('scroll', scheduleRolls, { passive: true });
+    window.addEventListener('resize', scheduleRolls);
+    updateRolls();
+  }
+
   /* ---------- service pre-selection ---------- */
   const serviceSelect = $('#service-select');
   const formWrap = $('.contact-form-wrap');
