@@ -9,7 +9,7 @@ Le fotografie del sito provengono da **Pexels** e sono utilizzate secondo la [Pe
 | Hero — anello in oro con diamante | The Glorious  Studio | [Pexels](https://www.pexels.com/photo/18451698/) |
 | Lo Studio — perito con calibro (B/N) | Tima Miroshnichenko | [Pexels](https://www.pexels.com/photo/6263112/) |
 | Mediazioni — gioielli in boutique | Vedat Kandemir | [Pexels](https://www.pexels.com/photo/29043373/) |
-| Metodo — banco di lavoro dell'orafo | TARIK BAYRAM | [Pexels](https://www.pexels.com/photo/33748058/) |
+| Metodo — lente da orafo sui diamanti | Plato Terentev | [Pexels](https://www.pexels.com/photo/5912127/) |
 | Opere 01 — diamante taglio smeraldo | The Glorious  Studio | [Pexels](https://www.pexels.com/photo/19895205/) |
 | Opere 02 — collana in oro e diamanti | Anujith Rajasekharan | [Pexels](https://www.pexels.com/photo/24815712/) |
 | Opere 03 — rubini | Abdul Matloob | [Pexels](https://www.pexels.com/photo/13307185/) |
